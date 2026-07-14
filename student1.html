@@ -1,92 +1,155 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 
-    <!-- Character Encoding -->
     <meta charset="UTF-8">
 
-    <!-- Responsive Design -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Website Title -->
-    <title>Student Profile</title>
+    <title>Student Dashboard</title>
 
-    <!-- Bootstrap 5 CDN -->
+    <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- External CSS -->
     <link rel="stylesheet" href="style.css">
 
 </head>
+
 <body>
 
-<!-- ================= NAVBAR ================= -->
+<!-- Navbar -->
 
-<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+<nav class="navbar navbar-expand-lg navbar-dark bg-secondary">
 
     <div class="container">
 
-        <a class="navbar-brand fw-bold" href="#">Student Profile</a>
-
-        <!-- Mobile Menu Button -->
-        <button class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#menu">
-
-            <span class="navbar-toggler-icon"></span>
-
-        </button>
-
-        <!-- Navbar Links -->
-        <div class="collapse navbar-collapse" id="menu">
-
-            <ul class="navbar-nav ms-auto">
-
-                <li class="nav-item">
-                    <a class="nav-link active" href="#">Home</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#">About</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#">Contact</a>
-                </li>
-
-            </ul>
-
-        </div>
+        <a class="navbar-brand fw-bold" href="#">
+            Student Dashboard
+        </a>
 
     </div>
 
 </nav>
 
-<!-- ================= PROFILE CARD ================= -->
+<!-- Main Content -->
 
 <div class="container my-5">
 
-    <div class="row justify-content-center">
+    <div class="row g-4">
 
-        <div class="col-lg-6 col-md-8">
+        <!-- Left Side Profile -->
 
-            <div class="card shadow profile-card">
+        <div class="col-lg-4">
 
-                <div class="card-body text-center">
+            <div class="card shadow text-center p-4">
 
-                    <img src="student.jpg"
-                         alt="Student Photo"
-                         class="profile-img">
+                <img src="student.jpg"
+                     alt="Student Photo"
+                     class="profile-img mx-auto">
 
-                    <h3 class="mt-3">Navya Sri</h3>
+                <h3 class="mt-3">Gedela Kusumitha</h3>
 
-                    <p><strong>Roll Number :</strong> A24126511135</p>
+                <hr>
 
-                    <p><strong>Branch :</strong> Information Technology</p>
+                <p><strong>Roll Number :</strong><br>A24126511139</p>
 
-                    <p><strong>Email :</strong> navya@gmail.com</p>
+                <p><strong>Branch :</strong><br>Information Technology</p>
 
+                <p><strong>Email :</strong><br>gedelakusumitha@gmail.com</p>
+
+                <button class="btn btn-primary w-100">
+                    View Profile
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Right Side Academic Details -->
+
+        <div class="col-lg-8">
+
+            <div class="card shadow p-4">
+
+                <h3 class="text-center mb-4">
+                    Academic Details
+                </h3>
+
+                <div class="table-responsive">
+
+                    <table class="table table-bordered table-hover text-center">
+
+                        <thead class="table-primary">
+
+                            <tr>
+
+                                <th>Subject</th>
+
+                                <th>Internal</th>
+
+                                <th>External</th>
+
+                                <th>Total</th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+
+                                <td>Python</td>
+
+                                <td>28</td>
+
+                                <td>60</td>
+
+                                <td>88</td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>DSA</td>
+
+                                <td>27</td>
+
+                                <td>58</td>
+
+                                <td>85</td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>Quantum Computing</td>
+
+                                <td>29</td>
+
+                                <td>61</td>
+
+                                <td>90</td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>Operating Systems</td>
+
+                                <td>30</td>
+
+                                <td>62</td>
+
+                                <td>92</td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
 
                 </div>
 
@@ -98,80 +161,11 @@
 
 </div>
 
-<!-- ================= ACADEMIC DETAILS ================= -->
-
-<div class="container mb-5">
-
-    <h2 class="text-center mb-4">
-        Academic Details
-    </h2>
-
-    <div class="row">
-
-        <div class="col-12">
-
-            <div class="table-responsive">
-
-                <table class="table table-bordered table-hover text-center">
-
-                    <thead class="table-primary">
-
-                        <tr>
-                            <th>Subject Name</th>
-                            <th>Internal Marks</th>
-                            <th>External Marks</th>
-                            <th>Total Marks</th>
-                        </tr>
-
-                    </thead>
-
-                    <tbody>
-
-                        <tr>
-                            <td>Java</td>
-                            <td>28</td>
-                            <td>60</td>
-                            <td>88</td>
-                        </tr>
-
-                        <tr>
-                            <td>Python</td>
-                            <td>27</td>
-                            <td>58</td>
-                            <td>85</td>
-                        </tr>
-
-                        <tr>
-                            <td>DBMS</td>
-                            <td>29</td>
-                            <td>61</td>
-                            <td>90</td>
-                        </tr>
-
-                        <tr>
-                            <td>Computer Networks</td>
-                            <td>30</td>
-                            <td>62</td>
-                            <td>92</td>
-                        </tr>
-
-                    </tbody>
-
-                </table>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</div>
-
-<!-- ================= FOOTER ================= -->
+<!-- Footer -->
 
 <footer class="bg-dark text-white text-center p-3">
 
-    <h5>Anil Neerukonda Institute of technology and sciences</h5>
+    <h5>Anil Neerukonda Institute of Technology and Sciences</h5>
 
     <p class="mb-0">
         © 2026 All Rights Reserved.
@@ -184,4 +178,5 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
+
 </html>
